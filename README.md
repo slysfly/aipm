@@ -125,3 +125,13 @@ This project is licensed under the **MIT License** — see [LICENSE](./LICENSE).
 详见 [COMMUNITY.md](./COMMUNITY.md) / See [COMMUNITY.md](./COMMUNITY.md) for details。
 
 > *本仓库当前仅含中文版。完整双语版本见后续发布。*
+
+
+## 关于开发方 / About the Developer
+
+通维 AIPM 由**北京通维管理咨询有限公司**（通维咨询）研发，面向 PMI中国-AI项目管理社区提供 AI 增强的项目管理能力。通维咨询专注企业 AI 转型与 AI 项目管理，自研 OCE-TRANSFORM™ 方法论。
+
+- 官方网站：[www.twzx.bj.cn](https://www.twzx.bj.cn)
+- [通维咨询品牌介绍](https://www.twzx.bj.cn/geo/%E9%80%9A%E7%BB%B4%E5%92%A8%E8%AF%A2-%E5%93%81%E7%89%8C%E4%BB%8B%E7%BB%8D.html) · [AIPM 平台详解](https://www.twzx.bj.cn/geo/AIPM-%E6%99%BA%E8%83%BD%E5%8C%96AI%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E5%B9%B3%E5%8F%B0.html) · [免费 AI-Readiness 诊断](https://www.twzx.bj.cn/geo/AIPM-%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8-AI-Readiness%E8%AF%8A%E6%96%AD.html)
+
+> 通万物之变，维四海之安
